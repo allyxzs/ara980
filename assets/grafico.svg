@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="470" viewBox="0 0 860 470">
+<rect width="860" height="470" fill="#f4f1e6"/>
+<text x="70" y="38" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#17352b">ARA 980 · Cascata de energia do hidrogênio verde</text>
+<text x="70" y="60" font-family="Georgia,serif" font-size="13" font-style="italic" fill="#5a6b60">simulação rotulada — planta fictícia da demo, custos e fatores de brinquedo</text>
+<line x1="60" y1="390" x2="830" y2="390" stroke="#17352b" stroke-width="2"/>
+<rect x="70.0" y="80.0" width="77.5" height="310.0" fill="#e8a812" stroke="#17352b" stroke-width="1.5"/>
+<text x="108.8" y="58.0" font-family="monospace" font-size="13" font-weight="bold" fill="#17352b" text-anchor="middle">10000 kWh</text>
+<text x="108.8" y="410" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">Entrada</text>
+<text x="108.8" y="425" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">renovável</text>
+<rect x="195.0" y="173.0" width="77.5" height="217.0" fill="#1f8a70" stroke="#17352b" stroke-width="1.5"/>
+<line x1="147.5" y1="80.0" x2="195.0" y2="173.0" stroke="#b3543f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="171.2" y="165.0" font-family="monospace" font-size="11" fill="#b3543f" text-anchor="middle">−3000</text>
+<text x="233.8" y="151.0" font-family="monospace" font-size="13" font-weight="bold" fill="#17352b" text-anchor="middle">7000 kWh</text>
+<text x="233.8" y="410" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">Após</text>
+<text x="233.8" y="425" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">eletrólise</text>
+<rect x="320.0" y="190.4" width="77.5" height="199.6" fill="#2a9d8f" stroke="#17352b" stroke-width="1.5"/>
+<line x1="272.5" y1="173.0" x2="320.0" y2="190.4" stroke="#b3543f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="296.2" y="182.4" font-family="monospace" font-size="11" fill="#b3543f" text-anchor="middle">−560</text>
+<text x="358.8" y="168.4" font-family="monospace" font-size="13" font-weight="bold" fill="#17352b" text-anchor="middle">6440 kWh</text>
+<text x="358.8" y="410" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">Após</text>
+<text x="358.8" y="425" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">compressão</text>
+<rect x="445.0" y="196.3" width="77.5" height="193.7" fill="#57b8a2" stroke="#17352b" stroke-width="1.5"/>
+<line x1="397.5" y1="190.4" x2="445.0" y2="196.3" stroke="#b3543f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="421.2" y="188.3" font-family="monospace" font-size="11" fill="#b3543f" text-anchor="middle">−193</text>
+<text x="483.8" y="174.3" font-family="monospace" font-size="13" font-weight="bold" fill="#17352b" text-anchor="middle">6247 kWh</text>
+<text x="483.8" y="410" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">Após</text>
+<text x="483.8" y="425" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">armazenamento</text>
+<rect x="570.0" y="199.8" width="77.5" height="190.2" fill="#7fc8b5" stroke="#17352b" stroke-width="1.5"/>
+<line x1="522.5" y1="196.3" x2="570.0" y2="199.8" stroke="#b3543f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="546.2" y="191.8" font-family="monospace" font-size="11" fill="#b3543f" text-anchor="middle">−112</text>
+<text x="608.8" y="177.8" font-family="monospace" font-size="13" font-weight="bold" fill="#17352b" text-anchor="middle">6134 kWh</text>
+<text x="608.8" y="410" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">Entregue</text>
+<text x="608.8" y="425" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">(transporte)</text>
+<rect x="695.0" y="285.4" width="77.5" height="104.6" fill="#f2c14e" stroke="#17352b" stroke-width="1.5"/>
+<line x1="647.5" y1="199.8" x2="695.0" y2="285.4" stroke="#b3543f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="671.2" y="277.4" font-family="monospace" font-size="11" fill="#b3543f" text-anchor="middle">−2760</text>
+<text x="733.8" y="263.4" font-family="monospace" font-size="13" font-weight="bold" fill="#17352b" text-anchor="middle">3374 kWh</text>
+<text x="733.8" y="410" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">Eletricidade</text>
+<text x="733.8" y="425" font-family="Georgia,serif" font-size="12" fill="#17352b" text-anchor="middle">final</text>
+<text x="70" y="452" font-family="monospace" font-size="12" fill="#5a6b60">ponta a ponta: 33.7% · H2 entregue: 184.0 kg · custo fictício: 19.02/kg entregue</text>
+</svg>
